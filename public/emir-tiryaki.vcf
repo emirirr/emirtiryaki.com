@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Tiryaki;İsmail Emir;;;
+FN;CHARSET=UTF-8:İsmail Emir Tiryaki
+TITLE;CHARSET=UTF-8:Full-Stack & Mobil Uygulama Geliştirici
+TEL;TYPE=CELL,VOICE:+905434476245
+EMAIL;TYPE=WORK,INTERNET:info@emirtiryaki.com
+URL:https://emirtiryaki.com
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/emir-tiryaki/
+ADR;TYPE=WORK;CHARSET=UTF-8:;;;İstanbul;;;Türkiye
+NOTE;CHARSET=UTF-8:Web sitesi\, iOS ve Android uygulama\, yönetim paneli.
+END:VCARD

@@ -319,6 +319,25 @@ function caseStudySeo(path: string, name: string, description: string): RouteSeo
   };
 }
 
+/** Dijital kartvizit — QR ve paylaşılan bağlantıyla açılır; aramada görünmesi istenmez. */
+function cardSeo(): RouteSeo {
+  const url = `${SITE}/kartvizit`;
+  return {
+    path: "/kartvizit",
+    lang: "tr",
+    title: "İsmail Emir Tiryaki — Dijital Kartvizit",
+    description:
+      "İsmail Emir Tiryaki, full-stack ve mobil uygulama geliştirici. Telefon, WhatsApp, e-posta ve rehbere kaydetme.",
+    canonical: url,
+    alternates: [],
+    robots: "noindex, follow",
+    ogType: "profile",
+    image: `${SITE}/emir-profile.jpg`,
+    indexable: false,
+    jsonLd: graph(person("tr"), website()),
+  };
+}
+
 function notFoundSeo(path: string): RouteSeo {
   return {
     path,
@@ -336,13 +355,14 @@ function notFoundSeo(path: string): RouteSeo {
 }
 
 /** Statik HTML olarak üretilen sayfalar (sitemap ve prerender bu listeyi kullanır). */
-export const PRERENDER_PATHS = ["/", "/en", "/projects", "/projects/kortbul/expo", "/projects/dacar/mobile"] as const;
+export const PRERENDER_PATHS = ["/", "/en", "/projects", "/projects/kortbul/expo", "/projects/dacar/mobile", "/kartvizit"] as const;
 
 export function getRouteSeo(pathname: string): RouteSeo {
   const path = pathname.replace(/\/$/, "") || "/";
   if (path === "/") return homeSeo("tr");
   if (path === "/en") return homeSeo("en");
   if (path === "/projects") return projectsSeo();
+  if (path === "/kartvizit") return cardSeo();
   const kortbul = path.match(/^\/projects\/kortbul\/([^/]+)$/);
   if (kortbul && isKortbulSlug(kortbul[1])) {
     return caseStudySeo(

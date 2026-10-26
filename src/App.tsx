@@ -14,6 +14,7 @@ const ProjectsPage = lazy(() => import("./pages/Projects"));
 const KortbulProjectPage = lazy(() => import("./pages/KortbulProjectPage"));
 const DacarMobileProjectPage = lazy(() => import("./pages/DacarMobileProjectPage"));
 const NotFound = lazy(() => import("./pages/NotFound"));
+const Kartvizit = lazy(() => import("./pages/Kartvizit"));
 
 const routeFallback = (
   <div className="flex min-h-[50vh] items-center justify-center bg-background text-sm text-muted-foreground">
@@ -69,6 +70,7 @@ export const AppRoutes = () => (
           <Route path="/projects" element={<ProjectsPage />} />
           <Route path="/projects/kortbul/:slug" element={<KortbulProjectPage />} />
           <Route path="/projects/dacar/mobile" element={<DacarMobileProjectPage />} />
+          <Route path="/kartvizit" element={<Kartvizit />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
