@@ -13,14 +13,17 @@ export { getRouteSeo, headTags, PRERENDER_PATHS };
 
 export function render(url: string): Promise<string> {
   return new Promise((resolve, reject) => {
-    let html = "";
+    const chunks: Buffer[] = [];
     const sink = new Writable({
       write(chunk, _enc, cb) {
-        html += chunk.toString();
+        chunks.push(Buffer.from(chunk));
         cb();
       },
       final(cb) {
-        resolve(html);
+        // React 18.3.1 hatası: 2048 baytlık tamponun sonuna çok baytlı harf sığmayınca
+        // tampon, boş kalan son baytıyla (0x00) gönderiliyor. HTML'de NUL bulunmaz ve
+        // UTF-8'de çok baytlı karakterlerin içinde yer almaz → güvenle atılır.
+        resolve(Buffer.from(Buffer.concat(chunks).filter((b) => b !== 0)).toString("utf8"));
         cb();
       },
     });

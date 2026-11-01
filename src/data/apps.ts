@@ -155,6 +155,20 @@ export const apps: StoreApp[] = [
         "Türkiye's classifieds platform from cars to real estate, electronics and machinery; web, mobile and admin panel.",
     },
   },
+  {
+    name: "MarinaBurada",
+    category: "Tekne malzemeleri",
+    tagline: "Tekne ve yat malzemeleri için onaylı satıcıları bir araya getiren pazar yeri; farklı satıcılardan tek sepette alışveriş.",
+    icon: "/apps/marinaburada.png",
+    builtWith: "React Native, Expo & Supabase ile geliştirildi",
+    appStore: "https://apps.apple.com/tr/app/marinaburada/id6826845087",
+    website: "https://www.marinaburada.com",
+    en: {
+      category: "Marine supplies",
+      tagline:
+        "A marketplace bringing together approved sellers of boat and yacht supplies; one cart across different sellers.",
+    },
+  },
 ];
 
 /** Geliştirmesi tamamlanan, mağaza yayını öncesindeki uygulamalar. */

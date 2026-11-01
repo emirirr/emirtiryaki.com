@@ -27,10 +27,10 @@ export const faq: FaqItem[] = [
   },
   {
     q: "Hangi mobil uygulamaları geliştirdiniz?",
-    a: "Yayında olanlar: Heybe (Kur'an ve din eğitimi), Kortbul (tenis ve padel kort/partner bulma), CarLog (araç bakım takibi), Adhan (namaz vakitleri) ve araç pazaryeri uygulamaları daCAR (Senegal), AvtoUzbek (Özbekistan), Marocar (Fas) ve NaijaCar (Nijerya), ayrıca ilan platformu Satılık (Türkiye). Yayına hazırlananlar: BharatKaar (Hindistan), AvtoBozor (Özbekistan) ve BanglaGari (Bangladeş).",
+    a: "Yayında olanlar: Heybe (Kur'an ve din eğitimi), Kortbul (tenis ve padel kort/partner bulma), CarLog (araç bakım takibi), Adhan (namaz vakitleri) ve araç pazaryeri uygulamaları daCAR (Senegal), AvtoUzbek (Özbekistan), Marocar (Fas) ve NaijaCar (Nijerya), ayrıca ilan platformu Satılık (Türkiye) ve tekne malzemeleri pazar yeri MarinaBurada (Türkiye). Yayına hazırlananlar: BharatKaar (Hindistan), AvtoBozor (Özbekistan) ve BanglaGari (Bangladeş).",
     en: {
       q: "Which mobile apps have you built?",
-      a: "Live apps: Heybe (learning the Quran and Islam), Kortbul (tennis and padel court/partner finder), CarLog (car maintenance log), Adhan (prayer times) and the car marketplace apps daCAR (Senegal), AvtoUzbek (Uzbekistan), Marocar (Morocco) and NaijaCar (Nigeria), plus the classifieds platform Satılık (Türkiye). Coming soon: BharatKaar (India), AvtoBozor (Uzbekistan) and BanglaGari (Bangladesh).",
+      a: "Live apps: Heybe (learning the Quran and Islam), Kortbul (tennis and padel court/partner finder), CarLog (car maintenance log), Adhan (prayer times) and the car marketplace apps daCAR (Senegal), AvtoUzbek (Uzbekistan), Marocar (Morocco) and NaijaCar (Nigeria), plus the classifieds platform Satılık (Türkiye) and the marine supplies marketplace MarinaBurada (Türkiye). Coming soon: BharatKaar (India), AvtoBozor (Uzbekistan) and BanglaGari (Bangladesh).",
     },
   },
   {
