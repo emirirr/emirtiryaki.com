@@ -22,16 +22,16 @@ const targets = [
   { url: "https://satilikapp.com", file: "satilik-web1" },
   { url: "https://heybeapp.com", file: "heybe-web1" },
   { url: "https://tiryakiyazilim.com", file: "tiryakiyazilim-live" },
-  { url: "https://selcuktiryaki.vercel.app", file: "selcuktiryaki1" },
-  { url: "https://inomasyon.vercel.app", file: "inomasyon1" },
+  { url: "https://selcuktiryaki.tiryakiyazilim.com", file: "selcuktiryaki1" },
+  { url: "https://inomasyon.tiryakiyazilim.com", file: "inomasyon1" },
   { url: "https://bizekatil.vercel.app", file: "bizekatil1" },
   { url: "https://altin-net.vercel.app", file: "altinnet1" },
-  { url: "https://printprice.vercel.app", file: "printprice1" },
+  { url: "https://printprice.tiryakiyazilim.com", file: "printprice1" },
   { url: "https://odak-crm.vercel.app", file: "odaksoftware1" },
   // Mobil kategorisindeki projeler telefon çerçevesinde gösterilir → telefon boyutu
   { url: "https://cebinde.kodlasa.com", file: "cebinde1", mobile: true },
   { url: "https://farkeder.kodlasa.com", file: "farkeder1", mobile: true },
-  { url: "https://pvmesage.vercel.app", file: "pvmesage1", mobile: true },
+  { url: "https://pvmesage.tiryakiyazilim.com", file: "pvmesage1", mobile: true },
 ];
 
 const only = process.argv.slice(2);
