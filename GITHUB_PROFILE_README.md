@@ -101,7 +101,7 @@ Web ve mobil istemcilerden API ve veri katmanına, dağıtım ve gözlemlenebili
 | [Kortbul (Expo)](https://github.com/emirirr/kortbul-mobile) | Rezervasyon ve kort süreçleri; Firebase, Clerk, EAS |
 | [Ege Teknik](https://egeateknik.com) | Teknik hizmet ve çözüm sunan işletme için kurumsal web sitesi |
 | [Doctor Site](https://doctor-site-phi.vercel.app/) | Randevu, konsültasyon ve doktor profilleri (Next.js, Prisma) |
-| [Kuta](https://kuta-ten.vercel.app/) | Kurye yönetimi; gerçek zamanlı izleme ve rota |
+| [Kuta](https://kuta.tiryakiyazilim.com/) | Kurye yönetimi; gerçek zamanlı izleme ve rota |
 | [Odak Software](https://odaksoftware.com) | Kurumsal CRM; müşteri ve satış süreçleri |
 
 Tüm projeler: [emirtiryaki.com/projects](https://emirtiryaki.com/projects)
