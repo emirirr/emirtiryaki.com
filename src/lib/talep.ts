@@ -1,7 +1,8 @@
-// Tiryaki CRM (Supabase) — tiryakiyazilim.com formuyla AYNI tabloya (`talepler`) yazar.
-// Publishable (anon) anahtar herkese açıktır; güvenlik RLS ile sağlanır.
-const SUPABASE_URL = "https://caoyyuzyuzlezlmvvbzz.supabase.co";
-const SUPABASE_KEY = "sb_publishable_W0NfxAPVQRzYOpQQdCfpFA_N837NSLz";
+// Tiryaki CRM — tiryakiyazilim.com formuyla AYNI tabloya (`talepler`) yazar.
+// 2026-11-27: Supabase yerine kendi sunucumuz. İstek sitenin KENDİ adresine gider (/rest/v1/talepler);
+// Caddy (vps-sunucu/caddy/siteler/emirtiryaki-com.caddy) CRM veritabanına aktarır. Anon anahtar herkese açık; güvenlik RLS ile.
+const SUPABASE_URL = "";
+const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ0aXJ5YWtpLWNybSIsInJvbGUiOiJhbm9uIiwiaWF0IjoxNzk1NzgxNTEwLCJleHAiOjIxMTExNDE1MTB9.VwyeBO4OPBKVL4U37i40NHIz0TjK-wwrKL-lLK7AY3c";
 
 // Basit robot filtresi: formlardaki gizli "website" alanı (insan görmez, bot doldurur)
 // doluysa ya da sayfa açıldıktan 3 sn içinde gönderildiyse talep sessizce yok sayılır.
