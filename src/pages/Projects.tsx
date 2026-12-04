@@ -74,6 +74,7 @@ function ProjectCard({ project }: { project: Project }) {
           <div className="relative aspect-[16/10] overflow-hidden bg-surface">
             <PortfolioImage
               src={images[0]}
+              live={project.link}
               alt={`${project.title} — ekran görüntüsü`}
               className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
               fallback={<ProjectPlaceholder title={project.title} icon={project.icon} />}

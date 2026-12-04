@@ -54,6 +54,7 @@ const LiveSites = () => {
               <div className="relative aspect-[16/10] overflow-hidden bg-surface">
                 <PortfolioImage
                   src={site.image}
+                  live={site.url}
                   alt={t(`${site.name} — ${site.domain} ana sayfası`, `${site.name} — ${site.domain} homepage`)}
                   className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                   fallback={<ProjectPlaceholder title={site.name} icon={Globe} />}

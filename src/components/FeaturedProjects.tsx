@@ -230,6 +230,7 @@ export function FeaturedProjects() {
                   {cover ? (
                     <PortfolioImage
                       src={cover}
+                      live={project.link}
                       alt={`${loc.title} — ${t("önizleme", "preview")}`}
                       className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.02]"
                       fallback={<ProjectPlaceholder title={loc.title} icon={project.icon} />}

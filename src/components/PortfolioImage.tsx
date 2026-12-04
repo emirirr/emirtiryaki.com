@@ -1,7 +1,8 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { LucideIcon } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { publicAssetUrl } from '@/lib/publicAssetUrl'
+import { canliEkranUrl } from '@/lib/canliEkran'
 
 type PortfolioImageProps = {
   src: string
@@ -10,6 +11,11 @@ type PortfolioImageProps = {
   fetchPriority?: 'high' | 'low' | 'auto'
   /** Görsel yüklenemezse gösterilecek içerik (eksik ekran görüntüleri için). */
   fallback?: React.ReactNode
+  /**
+   * Sitenin adresi. Site canlı listede ise önce sunucudan güncel ekran görüntüsü
+   * (/ekran/web/<host>.webp) istenir; alınamazsa `src` (sabit görsel) gösterilir.
+   */
+  live?: string | null
 }
 
 /** PNG için WebP `<source>`; düzen kutusu `className` ile (absolute / boyut). */
@@ -19,8 +25,36 @@ export function PortfolioImage({
   className,
   fetchPriority = 'low',
   fallback,
+  live,
 }: PortfolioImageProps) {
   const [failed, setFailed] = useState(false)
+  const liveSrc = canliEkranUrl(live)
+  const [liveFailed, setLiveFailed] = useState(false)
+  const liveRef = useRef<HTMLImageElement>(null)
+
+  // Önceden çizilmiş (prerender) HTML'de görsel, React bağlanmadan hata verebilir;
+  // o durumda onError hiç çalışmaz. Bağlanınca bir kez kontrol et.
+  useEffect(() => {
+    const img = liveRef.current
+    if (img && img.complete && img.naturalWidth === 0) setLiveFailed(true)
+  }, [liveSrc])
+
+  if (liveSrc && !liveFailed) {
+    return (
+      <div className={cn('relative z-[1] min-h-0', className)}>
+        <img
+          ref={liveRef}
+          src={liveSrc}
+          alt={alt}
+          loading="lazy"
+          decoding="async"
+          className="block h-full w-full object-cover object-top"
+          onError={() => setLiveFailed(true)}
+          {...{ fetchpriority: fetchPriority }}
+        />
+      </div>
+    )
+  }
   const resolvedSrc = publicAssetUrl(src)
   const isPng = /\.png$/i.test(src)
   /** Yalnızca public/portfolio görselleri için eş WebP; Vite asset URL’lerinde eş dosya yok. */
