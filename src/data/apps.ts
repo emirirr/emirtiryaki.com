@@ -14,7 +14,7 @@ export type StoreApp = {
 };
 
 /**
- * Mağazalarda yayında olan uygulamalar (Ekim 2026 kontrolü).
+ * Mağazalarda yayında olan uygulamalar (4 Aralık 2026 kontrolü: iTunes lookup + Google Play sayfası).
  * App Store hesapları: Emir Tiryaki (CarLog, Adhan), araç pazaryeri hesabı (daCAR, AvtoUzbek, Marocar, NaijaCar),
  * Kortbul ve Heybe müşteri hesapları. Google Play: Afrikaapp + Kortbul + Heybe.
  */
@@ -148,6 +148,7 @@ export const apps: StoreApp[] = [
     icon: "/apps/satilik.png",
     builtWith: "React Native, Expo & Supabase ile geliştirildi",
     appStore: "https://apps.apple.com/tr/app/sat%C4%B1l%C4%B1k/id6819636199",
+    googlePlay: "https://play.google.com/store/apps/details?id=com.satilikapp.app",
     website: "https://satilikapp.com",
     en: {
       category: "Türkiye · Classifieds",
@@ -156,17 +157,19 @@ export const apps: StoreApp[] = [
     },
   },
   {
-    name: "MarinaBurada",
+    // Marka adı 2026-11-28'de MarineSepeti oldu; App Store kaydı henüz eski adla (MarinaBurada) duruyor.
+    name: "MarineSepeti",
     category: "Tekne malzemeleri",
-    tagline: "Tekne ve yat malzemeleri için onaylı satıcıları bir araya getiren pazar yeri; farklı satıcılardan tek sepette alışveriş.",
-    icon: "/apps/marinaburada.png",
+    tagline:
+      "Tekne ve yat malzemeleri için onaylı satıcıları bir araya getiren pazar yeri; 21.000+ ürün, marinaya teslimat, farklı satıcılardan tek sepette alışveriş.",
+    icon: "/apps/marinesepeti.png",
     builtWith: "React Native, Expo & Supabase ile geliştirildi",
     appStore: "https://apps.apple.com/tr/app/marinaburada/id6826845087",
-    website: "https://www.marinaburada.com",
+    website: "https://www.marinesepeti.com",
     en: {
       category: "Marine supplies",
       tagline:
-        "A marketplace bringing together approved sellers of boat and yacht supplies; one cart across different sellers.",
+        "A marketplace bringing together approved sellers of boat and yacht supplies; 21,000+ products, delivery to the marina, one cart across different sellers.",
     },
   },
 ];
@@ -200,6 +203,19 @@ export const upcoming: StoreApp[] = [
     },
   },
   {
+    name: "Avtoelon",
+    category: "Özbekistan · Araç ilanları",
+    tagline: "Özbekçe ve Rusça araç ilanları: marka ve model sayfaları, so'm / dolar fiyat anahtarı, komisyonsuz ilan.",
+    icon: "/apps/avtoelon.png",
+    builtWith: "React Native, Expo & Supabase ile geliştirildi",
+    website: "https://www.avtoelon.com",
+    en: {
+      category: "Uzbekistan · Car listings",
+      tagline:
+        "Uzbek and Russian car listings: brand and model pages, so'm / dollar price switch, commission-free listings.",
+    },
+  },
+  {
     name: "BanglaGari",
     category: "Bangladeş · Araç pazaryeri",
     tagline: "Bangladeş için Bengalce/İngilizce araç alım-satım uygulaması; pazaryeri ailesinin yedinci ülkesi.",
@@ -209,6 +225,20 @@ export const upcoming: StoreApp[] = [
       category: "Bangladesh · Car marketplace",
       tagline:
         "A Bengali/English car marketplace app for Bangladesh; the seventh country of the marketplace family.",
+    },
+  },
+  {
+    name: "Dacargo",
+    category: "Senegal · Ulaşım pazaryeri",
+    tagline:
+      "Taksi, moto, ortak yolculuk, at arabası ve teslimat tek uygulamada; yolcu, sürücü ve yönetim uygulamaları, nakit ya da sürücüye havale.",
+    icon: "/apps/dacargo.png",
+    builtWith: "React Native, Expo & Supabase ile geliştirildi",
+    website: "https://dacargo.vercel.app",
+    en: {
+      category: "Senegal · Mobility marketplace",
+      tagline:
+        "Taxi, moto, ride sharing, horse cart and delivery in one app; passenger, driver and admin apps, cash or transfer to the driver.",
     },
   },
 ];

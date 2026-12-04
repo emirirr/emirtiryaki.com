@@ -45,6 +45,58 @@ export const categories = [
 /** featured: true → ana sayfa sticky vitrin (en fazla 6). Sıra: featuredOrder küçükten büyüğe; yoksa 999 sayılır. */
 export const projects = [
   {
+    id: 64,
+    title: 'Rayotec Marine — Yat ve Tekne LED Aydınlatma',
+    description:
+      'Yat ve su altı LED aydınlatma markası için kaydırdıkça ışıkları yanan ürün sahnesi ve tarayıcıda gezilebilen 3D yat içeren ürün sitesi.',
+    longDescription:
+      'Rayotec Marine, TEKOM Savunma ve Havacılık iştiraki olan yat ve tekne aydınlatma markası. Site sıfırdan tasarlandı: açılışta BLUVERA-U03 su altı armatürünün LED\'leri sayfa kaydırıldıkça tek tek yanıyor, watt değeri canlı değişiyor ve sahne gece moduna geçiyor.\n\nBlender\'da modellenen yat, İstanbul Boğazı gece sahnesinde three.js ile gerçek zamanlı ışıklandırılıyor; ziyaretçi yatı sürükleyerek çeviriyor ve su altı, iç mekân, merdiven ve navigasyon ışık gruplarını ayrı ayrı açıp kapatıyor.\n\nBLUVERA, LUMERA, VELORA, TEKORA ve NAVIRA serilerindeki 23 ürünün Türkçe/İngilizce ürün sayfaları, katalog ve belge indirme, sık sorulan sorular ve WhatsApp/e-posta teklif formu var. Eski WordPress sitesinden yönlendirmeli geçiş, sitemap ve yapılandırılmış veri ile yapıldı.',
+    technologies: ['three.js', 'WebGL', 'Blender', 'JavaScript', 'Nginx'],
+    category: 'Web Uygulaması',
+    icon: Zap,
+    link: 'https://www.rayotecmarine.com',
+    github: null,
+    features: [
+      'Kaydırmaya bağlı LED ürün sahnesi',
+      'Boğaz gece sahnesinde gezilebilen 3D yat',
+      '23 ürün, Türkçe/İngilizce ürün sayfaları',
+      'WhatsApp/e-posta teklif formu',
+    ],
+    imageKey: 'rayotecmarine',
+    additionalImages: ['/portfolio/images/rayotecmarine-web1.png'],
+    challenges: ['Ağır 3D sahneyi mobilde akıcı tutmak', 'Eski WordPress adreslerini kaybetmeden taşımak'],
+    solutions: ['WebGL optimizasyonu ve kaydırmaya bağlı animasyon', 'Yönlendirme haritası, sitemap ve yapılandırılmış veri'],
+    duration: '2026',
+    teamSize: 'Müşteri projesi',
+    logo: null,
+  },
+  {
+    id: 65,
+    title: 'Rayotecnology — Yazılım ve Teknoloji Stüdyosu',
+    description:
+      'Rayotec çatısı altındaki yazılım ekibinin tanıtım sitesi; WebGL ile çizilen 3D logo, hizmetler, projeler ve teklif formu.',
+    longDescription:
+      'Rayotecnology, Rayotec\'in web, mobil, gömülü yazılım/IoT, 3D ve yapay zekâ projeleri geliştiren yazılım ekibi. Tanıtım sitesi tek sayfalık, Türkçe/İngilizce ve koyu tasarımlı; açılıştaki 3D logo three.js ile tarayıcıda çiziliyor.\n\nSitede altı hizmet alanı, Rayotec Marine ve MarineSepeti proje anlatımları, çalışma süreci ve teknoloji listesi yer alıyor. Teklif formu bütçe aralığı ve proje türü soruyor, mesajı WhatsApp veya e-posta ile cihazda hazırlıyor; veri sunucuda saklanmıyor.',
+    technologies: ['three.js', 'WebGL', 'JavaScript', 'Nginx'],
+    category: 'Web Uygulaması',
+    icon: Sparkles,
+    link: 'https://www.rayotecnology.com',
+    github: null,
+    features: [
+      'WebGL ile 3D logo',
+      'Türkçe/İngilizce tek sayfa',
+      'Hizmet ve proje anlatımları',
+      'Veri saklamayan teklif formu',
+    ],
+    imageKey: 'rayotecnology',
+    additionalImages: ['/portfolio/images/rayotecnology-web1.png'],
+    challenges: ['Donanım ve yazılım hizmetlerini tek sayfada anlaşılır anlatmak'],
+    solutions: ['Altı hizmet alanı, gerçek proje örnekleri ve süreç adımları'],
+    duration: '2026',
+    teamSize: 'Müşteri projesi',
+    logo: null,
+  },
+  {
     id: 63,
     title: 'Appcarfy — Ürün Stüdyosu',
     description:
@@ -997,7 +1049,7 @@ export const projects = [
     technologies: ['Next.js', 'TypeScript', 'Expo', 'React Native'],
     category: 'Web Uygulaması',
     icon: Coins,
-    link: 'https://altin-net.vercel.app',
+    link: 'https://www.altin.net',
     github: null,
     features: [
       'Canlı altın, döviz ve kripto fiyatları',

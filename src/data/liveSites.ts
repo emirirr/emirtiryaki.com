@@ -8,7 +8,7 @@ export type LiveSite = {
   builtWith: string;
 };
 
-/** Kendi alan adında yayında olan siteler (Ekim 2026 itibarıyla erişilebilir). */
+/** Kendi alan adında yayında olan siteler (Aralık 2026 itibarıyla erişilebilir). */
 export const sites: LiveSite[] = [
   {
     name: "daCAR",
@@ -65,6 +65,15 @@ export const sites: LiveSite[] = [
     builtWith: "React, Vite & Supabase ile geliştirildi",
   },
   {
+    name: "Avtoelon",
+    domain: "avtoelon.com",
+    url: "https://www.avtoelon.com",
+    sector: "Özbekistan · Araç ilanları",
+    sectorEn: "Uzbekistan · Car listings",
+    image: "/portfolio/images/avtoelon-web1.png",
+    builtWith: "React, Vite & Supabase ile geliştirildi",
+  },
+  {
     name: "Satılık",
     domain: "satilikapp.com",
     url: "https://satilikapp.com",
@@ -72,6 +81,42 @@ export const sites: LiveSite[] = [
     sectorEn: "Türkiye · Classifieds",
     image: "/portfolio/images/satilik-web1.png",
     builtWith: "React, Vite & Supabase ile geliştirildi",
+  },
+  {
+    name: "MarineSepeti",
+    domain: "marinesepeti.com",
+    url: "https://www.marinesepeti.com",
+    sector: "Türkiye · Denizcilik pazaryeri",
+    sectorEn: "Türkiye · Marine marketplace",
+    image: "/portfolio/images/marinesepeti-web1.png",
+    builtWith: "Next.js & Supabase ile geliştirildi",
+  },
+  {
+    name: "altın.net",
+    domain: "altin.net",
+    url: "https://www.altin.net",
+    sector: "Finans · Canlı altın ve döviz",
+    sectorEn: "Finance · Live gold & FX rates",
+    image: "/portfolio/images/altinnet1.png",
+    builtWith: "Next.js & TypeScript ile geliştirildi",
+  },
+  {
+    name: "Rayotec Marine",
+    domain: "rayotecmarine.com",
+    url: "https://www.rayotecmarine.com",
+    sector: "Yat ve tekne LED aydınlatma",
+    sectorEn: "Yacht & boat LED lighting",
+    image: "/portfolio/images/rayotecmarine-web1.png",
+    builtWith: "three.js, WebGL & Blender ile geliştirildi",
+  },
+  {
+    name: "Rayotecnology",
+    domain: "rayotecnology.com",
+    url: "https://www.rayotecnology.com",
+    sector: "Yazılım ve teknoloji stüdyosu",
+    sectorEn: "Software & technology studio",
+    image: "/portfolio/images/rayotecnology-web1.png",
+    builtWith: "three.js & WebGL ile geliştirildi",
   },
   {
     name: "Heybe",
