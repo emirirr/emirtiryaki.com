@@ -495,7 +495,8 @@ export const projects = [
     technologies: ['React', 'Node.js', 'PostgreSQL', 'TypeScript', 'AWS'],
     category: 'Web Uygulaması',
     icon: Settings,
-    link: 'https://odak-crm.vercel.app',
+    // 04.12.2026: Vercel dağıtımı kapalı (402); bağlantı kaldırıldı. Site dönünce eski adresi geri yazın: https://odak-crm.vercel.app
+    link: 'https://emirtiryaki.com',
     github: null,
     features: ['CRM ve müşteri yönetimi', 'Satış süreçleri ve takip', 'Görev ve hatırlatmalar', 'Raporlama'],
     imageKey: 'odaksoftware',
@@ -702,7 +703,8 @@ export const projects = [
     technologies: ['React', 'Vite', 'TypeScript', 'HTML'],
     category: 'Web Uygulaması',
     icon: Users,
-    link: 'https://bizekatil.vercel.app',
+    // 04.12.2026: Vercel dağıtımı kapalı (402); bağlantı kaldırıldı. Site dönünce eski adresi geri yazın: https://bizekatil.vercel.app
+    link: 'https://emirtiryaki.com',
     github: null,
     features: ['Landing ve web-app ayrımı', 'Vercel uyumlu yapı', 'Modern React toolchain'],
     imageKey: 'bizekatil',

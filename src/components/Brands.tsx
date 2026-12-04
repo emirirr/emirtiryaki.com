@@ -4,7 +4,18 @@ import { fadeUp, staggerContainer } from "@/lib/motion";
 import { Section, SectionHeading } from "@/components/SectionHeading";
 import { useLang, useT } from "@/i18n/lang";
 
-const brands = [
+type Brand = {
+  name: string;
+  description: string;
+  logo: string;
+  /** Sitesi kapalıysa null: kart tıklanmaz, alan adı gösterilmez. */
+  website: string | null;
+  domain: string | null;
+  category: string;
+  en: { description: string; category: string };
+};
+
+const brands: Brand[] = [
   {
     name: "Tiryaki Yazılım",
     description: "Kurumsal web, mobil uygulama ve e-ticaret çözümleri sunan yazılım şirketi.",
@@ -18,8 +29,9 @@ const brands = [
     name: "Odak Software",
     description: "İşletmeler için müşteri, satış ve süreç yönetimi sunan CRM sistemi.",
     logo: "/brands/logos/odaksoftware.svg",
-    website: "https://odak-crm.vercel.app",
-    domain: "odak-crm.vercel.app",
+    // 04.12.2026: odak-crm.vercel.app kapalı (Vercel 402); site dönünce adresi geri yazın.
+    website: null,
+    domain: null,
     category: "CRM / SaaS",
     en: { description: "A CRM system for businesses covering customers, sales and processes.", category: "CRM / SaaS" },
   },
@@ -58,10 +70,10 @@ const Brands = () => {
             <motion.a
               key={brand.name}
               variants={fadeUp}
-              href={brand.website}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="card-surface card-lift group flex items-start gap-4 p-6"
+              href={brand.website ?? undefined}
+              target={brand.website ? "_blank" : undefined}
+              rel={brand.website ? "noopener noreferrer" : undefined}
+              className={`card-surface group flex items-start gap-4 p-6${brand.website ? " card-lift" : ""}`}
             >
               <span className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-border bg-white p-2">
                 <img
@@ -75,15 +87,17 @@ const Brands = () => {
               <span className="min-w-0 flex-1">
                 <span className="flex items-center justify-between gap-2">
                   <span className="font-bold tracking-tight text-foreground">{brand.name}</span>
-                  <ArrowUpRight className="h-4 w-4 shrink-0 text-muted-foreground transition-colors group-hover:text-primary" />
+                  {brand.website && (
+                    <ArrowUpRight className="h-4 w-4 shrink-0 text-muted-foreground transition-colors group-hover:text-primary" />
+                  )}
                 </span>
                 <span className="block text-xs font-semibold text-primary">{lang === "en" ? brand.en.category : brand.category}</span>
                 <span className="mt-2 block text-sm leading-relaxed text-muted-foreground">
                   {lang === "en" ? brand.en.description : brand.description}
                 </span>
-                <span className="mt-3 block text-xs font-medium text-muted-foreground">
-                  {brand.domain}
-                </span>
+                {brand.domain && (
+                  <span className="mt-3 block text-xs font-medium text-muted-foreground">{brand.domain}</span>
+                )}
               </span>
             </motion.a>
           ))}

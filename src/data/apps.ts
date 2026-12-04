@@ -234,7 +234,7 @@ export const upcoming: StoreApp[] = [
       "Taksi, moto, ortak yolculuk, at arabası ve teslimat tek uygulamada; yolcu, sürücü ve yönetim uygulamaları, nakit ya da sürücüye havale.",
     icon: "/apps/dacargo.png",
     builtWith: "React Native, Expo & Supabase ile geliştirildi",
-    website: "https://dacargo.vercel.app",
+    // 04.12.2026: dacargo.vercel.app 404 veriyor (eski Vercel projesi silindi); bağlantı kaldırıldı.
     en: {
       category: "Senegal · Mobility marketplace",
       tagline:
